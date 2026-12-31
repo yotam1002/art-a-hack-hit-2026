@@ -5,6 +5,6 @@ Same layout as artahack/artahack.github.io (Jekyll):
 - images/projects/2026-hit/<project>/ : cover image and process photos
 - _alumni/2026-hit/<First-Last>.md : one file per student (name, occupation, edition, links)
 
-Still missing: cover images, process photos, team names for 6:29 and Quantum Typography, alumni details, the 6:29 live link.
+Still missing: alumni details and the 6:29 live link. No cover images or process photos are available.
 Videos over 100 MB cannot go into GitHub; the site embeds YouTube videos instead.
 "2026-hit" is a working name for the edition; Ellen may pick another.

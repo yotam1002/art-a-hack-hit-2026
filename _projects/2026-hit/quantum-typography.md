@@ -5,7 +5,11 @@ image       : /images/projects/2026-hit/quantum-typography/cover.jpg
 edition     : 2026-hit
 
 members:
-# TODO: add the team members
+ - name     : Liron Shahak
+ - name     : Yuli Basman
+ - name     : Noa Vaknin
+ - name     : Eilay Shpolansky
+ - name     : Inbar Nir
 ---
 
 In quantum physics, a particle stays in a state of chaos until someone observes it. Starting from superposition, the idea that a system can hold several states at once, the team translated quantum concepts into typography, first numbers and then letters, and used eye focus as the moment a form settles. They generated the visuals with AI tools and propose "quantum design": interfaces that are never fixed but respond to the viewer, turning our interaction with computers into an emotional dialogue.
